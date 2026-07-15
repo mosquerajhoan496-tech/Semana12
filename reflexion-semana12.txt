@@ -1,0 +1,5 @@
+Durante este curso aprendí que la tecnología puede convertirse en una herramienta muy importante para fortalecer la participación ciudadana y la organización comunitaria. 
+También comprendí que una plataforma digital puede facilitar la creación de causas, el registro de apoyos y la generación de documentos que respalden las peticiones de una comunidad.
+Aprendí la importancia de proteger los datos personales y aplicar buenas prácticas de seguridad en los sistemas. Además, entendí cómo se conectan el backend, las bases de datos, la automatización y la generación de documentos para desarrollar soluciones completas. 
+El uso de metodologías ágiles también permitió organizar mejor el trabajo durante el desarrollo del proyecto. Considero que herramientas como "Petición en 3 Clics" pueden acercar a los ciudadanos a los procesos democráticos y hacer más visible la voz de la comunidad.
+Este curso me dejó como aprendizaje que la tecnología debe utilizarse de manera responsable para resolver problemas reales y generar un impacto positivo en la sociedad.
